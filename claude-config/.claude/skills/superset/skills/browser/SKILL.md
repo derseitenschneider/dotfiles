@@ -1,8 +1,8 @@
 ---
 name: browser
-description: Open, navigate, screenshot, read, click, and type in web pages from an agent. Use when the user asks to open a URL, preview or verify a running web app, check a page's console, fill a form, click through a web flow, or automate anything in a browser, including "open localhost:3000", "screenshot the page", "what does the console say", "click the submit button", "I'm logged in on Chrome". Drives the in-app browser pane of a Paradev (formerly Superset) workspace by default and Browser Use for browsers the panes cannot reach.
 argument-hint: URL or what to do in the browser
 allowed-tools: Bash(superset:*) Bash(paradev:*) Bash(curl:*)
+description: "Old name of paradev:browser. Use paradev:browser."
 ---
 
 # Paradev Browser Control
@@ -44,7 +44,7 @@ the pane verbs already cover those.
    and require `list`, `open`, `navigate`, `screenshot`, `eval`, `console`, and
    `cdp`. The `--help` fallback covers a CLI older than 1.34.0 (no `schema`) and
    a machine without `jq`. If the verbs are absent, run `superset update`
-   and recheck. The app-bundled CLI (`~/.superset/bin/superset`) updates only
+   and recheck. The app-bundled CLI (`~/.paradev/bin/superset`) updates only
    with the desktop app, so if it lacks `browser`, updating the app is the fix;
    check `type -a superset` for another install before giving up.
 2. Resolve the workspace. Inside a workspace, use `$SUPERSET_WORKSPACE_ID`;

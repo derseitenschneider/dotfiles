@@ -79,7 +79,7 @@ and asked her what to fix):
 - Die Charterfahrt speichert jetzt das gewählte Fahrzeug
 - Plakatreproduktion: Vorname ist Pflicht, Datenschutz-Checkbox ist drin
 - Erfolgsmeldungen sind überall per Sie
-Zwei Sachen für dich:
+Zwei offene Fragen:
 - Die Telefonnummer verliert die führende 0, weil das Feld nur Zahlen nimmt. Soll ich das umstellen, oder ist das so gewünscht?
 - Die Mails an die SBB-Postfächer sehe ich nicht. Kann Sofia kurz bestätigen, dass sie ankommen?
 ```

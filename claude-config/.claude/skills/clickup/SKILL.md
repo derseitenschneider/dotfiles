@@ -49,7 +49,7 @@ terminal and the repo docs.
 - Extra fixes as a lead-in sentence plus bullets: `Hab dabei noch ein paar Sachen gefixt:`. One line each,
   in her words, what changed for the user.
 - Her decisions last: a single one as a question (`…, oder?`, `Jetzt schon oder beim Launch?`), several as
-  `Zwei Sachen für dich:` plus bullets, each naming who decides when it is not her.
+  `Zwei offene Fragen:` plus bullets (not `Zwei Sachen für …`, which Brian finds AI-ish), each naming who decides when it is not her.
 - A done comment is one or two sentences, about 20 words. Only her decisions justify more, up to about 60.
 - Versions, plugin names, paths, field keys, numbers from logs, PR and doc links live in the repo.
 
